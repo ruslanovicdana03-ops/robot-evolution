@@ -47,7 +47,7 @@ let shieldUntil=0;function damagePlayer(d){if(performance.now()<shieldUntil)d*=.
 // Combat abilities
 const skillWrap=document.createElement('div');skillWrap.className='skills';
 skillWrap.innerHTML='<button class="skillBtn" id="laserSkill"><b>LASER</b><small>4s</small></button><button class="skillBtn" id="pulseSkill"><b>PULSE</b><small>8s</small></button><button class="skillBtn" id="shieldSkill"><b>SHIELD</b><small>12s</small></button>';
-document.querySelector('.bottom').appendChild(skillWrap);
+document.querySelector('.bottom').insertBefore(skillWrap,document.querySelector('.actions'));
 function cooldownButton(id,seconds,run){const b=$(id);let ready=true;b.addEventListener('pointerdown',e=>{e.preventDefault();if(!ready){toast('ABILITY RECHARGING');return}ready=false;b.classList.add('cooling');run();let left=seconds;b.querySelector('small').textContent=left+'s';const timer=setInterval(()=>{left--;b.querySelector('small').textContent=left>0?left+'s':'READY';if(left<=0){clearInterval(timer);ready=true;b.classList.remove('cooling')}},1000)})}
 cooldownButton('laserSkill',4,()=>{let target=null,dist=27;for(const e of enemies){const d=player.position.distanceTo(e.model.position);if(d<dist){dist=d;target=e}}if(!target){toast('NO TARGET IN RANGE');return}target.hp-=Math.round((FORMS[form].dmg+upgrade*8)*2.8);toast('ENERGY LASER');if(target.hp<=0)kill(target);updateUI()});
 cooldownButton('pulseSkill',8,()=>{let hitCount=0;for(const e of [...enemies]){if(player.position.distanceTo(e.model.position)<9){e.hp-=Math.round((FORMS[form].dmg+upgrade*8)*1.65);hitCount++;if(e.hp<=0)kill(e)}}toast(hitCount?'PULSE HIT · '+hitCount+' TARGETS':'NO ROBOTS IN RANGE');updateUI()});
