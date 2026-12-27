@@ -114,5 +114,6 @@ const target=player.position.clone(),offset=new THREE.Vector3(0,13,15);camera.po
 if(gateSpin()){}renderer.render(scene,camera)}
 function gateSpin(){const g=environment.userData.portal;if(g)g.rotation.y=Math.sin(elapsed*.7)*.04;return true}
 updateHud();$('loading').classList.add('hidden');camera.position.set(0,13,15);camera.lookAt(0,0,0);loop();
+window.__robotGameReady=true;
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,1.6))});
 })();
