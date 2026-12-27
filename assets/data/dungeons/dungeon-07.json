@@ -1,0 +1,12 @@
+{
+  "id": "dungeons-07",
+  "name": "Core Citadel",
+  "order": 7,
+  "description": "Отдельное испытание с рекомендуемым уровнем и добычей.",
+  "level": 27,
+  "reward": 780,
+  "xp": 460,
+  "loot": [
+    "items-07"
+  ]
+}

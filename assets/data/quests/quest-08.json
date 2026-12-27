@@ -1,0 +1,10 @@
+{
+  "id": "quests-08",
+  "name": "Storm Watch",
+  "order": 8,
+  "description": "Задача исследования или боя с наградой.",
+  "objective": "Активируй маяк",
+  "target": 6,
+  "reward": 305,
+  "xp": 175
+}

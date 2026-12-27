@@ -1,0 +1,9 @@
+{
+  "id": "pets-01",
+  "name": "Mini Scout",
+  "order": 1,
+  "description": "Спутник робота с постоянным небольшим бонусом.",
+  "rarity": "common",
+  "cost": 100,
+  "bonus": 0.02
+}

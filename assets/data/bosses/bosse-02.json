@@ -1,0 +1,27 @@
+{
+  "id": "bosses-02",
+  "name": "Dune Colossus",
+  "order": 2,
+  "description": "Босс с несколькими фазами боя и увеличенной наградой.",
+  "health": 2150,
+  "damage": 47,
+  "reward": 375,
+  "xp": 450,
+  "phases": [
+    {
+      "name": "Обычная",
+      "threshold": 1,
+      "attack": "Комбинированная атака"
+    },
+    {
+      "name": "Ярость",
+      "threshold": 0.55,
+      "attack": "Ускоренные атаки"
+    },
+    {
+      "name": "Последний рубеж",
+      "threshold": 0.2,
+      "attack": "Особая атака"
+    }
+  ]
+}

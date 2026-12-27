@@ -1,0 +1,1 @@
+import{removeItem,addItem}from"./inventory.js";export function craft(s,r){for(const x of r.ingredients||[])if((s.inventory.find(v=>v.id===x.id)?.amount||0)<x.amount)return{ok:false,reason:"Не хватает материалов"};for(const x of r.ingredients||[])removeItem(s,x.id,x.amount);addItem(s,r.output,1);s.crafted.push(r.id);return{ok:true}}

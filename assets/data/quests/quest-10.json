@@ -1,0 +1,10 @@
+{
+  "id": "quests-10",
+  "name": "Final Breach",
+  "order": 10,
+  "description": "Задача исследования или боя с наградой.",
+  "objective": "Собери 6 деталей",
+  "target": 8,
+  "reward": 375,
+  "xp": 215
+}

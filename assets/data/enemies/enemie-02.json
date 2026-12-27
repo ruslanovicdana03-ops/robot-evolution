@@ -1,0 +1,12 @@
+{
+  "id": "enemies-02",
+  "name": "Scrap Bot",
+  "order": 2,
+  "description": "Противник с характеристиками, наградой и рекомендуемой зоной.",
+  "zone": "zones-02",
+  "health": 115,
+  "damage": 9,
+  "xp": 22,
+  "credits": 15,
+  "rarity": "common"
+}

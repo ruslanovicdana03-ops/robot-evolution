@@ -1,0 +1,9 @@
+{
+  "id": "zones-05",
+  "name": "Neon Harbor",
+  "order": 5,
+  "description": "Регион мира со своим уровнем опасности и рекомендуемой силой.",
+  "level": 15,
+  "threat": "Средняя",
+  "recommendedPower": 500
+}

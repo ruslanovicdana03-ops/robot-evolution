@@ -1,0 +1,10 @@
+{
+  "id": "quests-03",
+  "name": "Cold Storage",
+  "order": 3,
+  "description": "Задача исследования или боя с наградой.",
+  "objective": "Победи охранника зоны",
+  "target": 6,
+  "reward": 130,
+  "xp": 75
+}

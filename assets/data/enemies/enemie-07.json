@@ -1,0 +1,12 @@
+{
+  "id": "enemies-07",
+  "name": "Void Stalker",
+  "order": 7,
+  "description": "Противник с характеристиками, наградой и рекомендуемой зоной.",
+  "zone": "zones-07",
+  "health": 490,
+  "damage": 29,
+  "xp": 82,
+  "credits": 60,
+  "rarity": "epic"
+}

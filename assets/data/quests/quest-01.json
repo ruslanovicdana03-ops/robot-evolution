@@ -1,0 +1,10 @@
+{
+  "id": "quests-01",
+  "name": "First Patrol",
+  "order": 1,
+  "description": "Задача исследования или боя с наградой.",
+  "objective": "Победи 4 разведчиков",
+  "target": 4,
+  "reward": 60,
+  "xp": 35
+}

@@ -1,0 +1,11 @@
+{
+  "id": "weapons-08",
+  "name": "Shock Maul",
+  "order": 8,
+  "description": "Оружие с параметрами урона, дальности и стоимости.",
+  "damage": 141,
+  "range": 8,
+  "cooldown": 1.6600000000000001,
+  "cost": 710,
+  "rarity": "epic"
+}

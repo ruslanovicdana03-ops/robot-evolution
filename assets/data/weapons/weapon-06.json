@@ -1,0 +1,11 @@
+{
+  "id": "weapons-06",
+  "name": "Twin Lasers",
+  "order": 6,
+  "description": "Оружие с параметрами урона, дальности и стоимости.",
+  "damage": 107,
+  "range": 6,
+  "cooldown": 1.5,
+  "cost": 530,
+  "rarity": "rare"
+}

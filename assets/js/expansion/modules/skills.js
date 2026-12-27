@@ -1,0 +1,1 @@
+export const SKILL_TREE=[{id:"power-1",name:"Усиленный импульс",cost:1},{id:"armor-1",name:"Композитная броня",cost:1},{id:"energy-1",name:"Энергоячейка",cost:1},{id:"power-2",name:"Фокусировка",cost:2}];export function buySkill(s,x){s.skills=s.skills||[];if(s.skills.includes(x.id)||(s.skillPoints||0)<x.cost)return false;s.skillPoints-=x.cost;s.skills.push(x.id);return true}

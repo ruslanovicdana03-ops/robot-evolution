@@ -1,0 +1,9 @@
+{
+  "id": "items-09",
+  "name": "Quantum Dust",
+  "order": 9,
+  "description": "Материал или компонент для улучшения оборудования.",
+  "rarity": "legendary",
+  "value": 125,
+  "stack": 99
+}

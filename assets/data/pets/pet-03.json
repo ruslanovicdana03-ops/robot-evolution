@@ -1,0 +1,9 @@
+{
+  "id": "pets-03",
+  "name": "Frost Cub",
+  "order": 3,
+  "description": "Спутник робота с постоянным небольшим бонусом.",
+  "rarity": "rare",
+  "cost": 460,
+  "bonus": 0.05
+}

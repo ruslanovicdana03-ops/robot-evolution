@@ -1,0 +1,9 @@
+{
+  "id": "items-07",
+  "name": "Plasma Cell",
+  "order": 7,
+  "description": "Материал или компонент для улучшения оборудования.",
+  "rarity": "epic",
+  "value": 95,
+  "stack": 99
+}

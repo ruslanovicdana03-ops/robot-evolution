@@ -1,0 +1,27 @@
+{
+  "id": "bosses-04",
+  "name": "Void Regent",
+  "order": 4,
+  "description": "Босс с несколькими фазами боя и увеличенной наградой.",
+  "health": 4050,
+  "damage": 71,
+  "reward": 625,
+  "xp": 750,
+  "phases": [
+    {
+      "name": "Обычная",
+      "threshold": 1,
+      "attack": "Комбинированная атака"
+    },
+    {
+      "name": "Ярость",
+      "threshold": 0.55,
+      "attack": "Ускоренные атаки"
+    },
+    {
+      "name": "Последний рубеж",
+      "threshold": 0.2,
+      "attack": "Особая атака"
+    }
+  ]
+}

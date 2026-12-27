@@ -1,0 +1,12 @@
+{
+  "id": "enemies-05",
+  "name": "Frost Guard",
+  "order": 5,
+  "description": "Противник с характеристиками, наградой и рекомендуемой зоной.",
+  "zone": "zones-05",
+  "health": 340,
+  "damage": 21,
+  "xp": 58,
+  "credits": 42,
+  "rarity": "rare"
+}

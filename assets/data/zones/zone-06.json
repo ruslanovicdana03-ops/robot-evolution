@@ -1,0 +1,9 @@
+{
+  "id": "zones-06",
+  "name": "Ashen Ridge",
+  "order": 6,
+  "description": "Регион мира со своим уровнем опасности и рекомендуемой силой.",
+  "level": 18,
+  "threat": "Средняя",
+  "recommendedPower": 600
+}

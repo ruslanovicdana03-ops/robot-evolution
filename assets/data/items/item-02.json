@@ -1,0 +1,9 @@
+{
+  "id": "items-02",
+  "name": "Energy Shard",
+  "order": 2,
+  "description": "Материал или компонент для улучшения оборудования.",
+  "rarity": "common",
+  "value": 20,
+  "stack": 99
+}

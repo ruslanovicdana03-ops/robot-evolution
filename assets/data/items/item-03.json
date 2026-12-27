@@ -1,0 +1,9 @@
+{
+  "id": "items-03",
+  "name": "Frost Core",
+  "order": 3,
+  "description": "Материал или компонент для улучшения оборудования.",
+  "rarity": "uncommon",
+  "value": 35,
+  "stack": 99
+}

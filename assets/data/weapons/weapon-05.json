@@ -1,0 +1,11 @@
+{
+  "id": "weapons-05",
+  "name": "Void Edge",
+  "order": 5,
+  "description": "Оружие с параметрами урона, дальности и стоимости.",
+  "damage": 90,
+  "range": 5,
+  "cooldown": 1.4200000000000002,
+  "cost": 440,
+  "rarity": "rare"
+}

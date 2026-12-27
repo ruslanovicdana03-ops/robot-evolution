@@ -1,0 +1,9 @@
+{
+  "id": "zones-04",
+  "name": "Void Core",
+  "order": 4,
+  "description": "Регион мира со своим уровнем опасности и рекомендуемой силой.",
+  "level": 12,
+  "threat": "Средняя",
+  "recommendedPower": 400
+}

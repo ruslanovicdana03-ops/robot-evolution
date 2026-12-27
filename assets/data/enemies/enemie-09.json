@@ -1,0 +1,12 @@
+{
+  "id": "enemies-09",
+  "name": "Rift Hunter",
+  "order": 9,
+  "description": "Противник с характеристиками, наградой и рекомендуемой зоной.",
+  "zone": "zones-09",
+  "health": 640,
+  "damage": 37,
+  "xp": 106,
+  "credits": 78,
+  "rarity": "legendary"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "items-10",
+  "name": "Nova Fragment",
+  "order": 10,
+  "description": "Материал или компонент для улучшения оборудования.",
+  "rarity": "mythic",
+  "value": 140,
+  "stack": 99
+}

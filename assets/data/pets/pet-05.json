@@ -1,0 +1,9 @@
+{
+  "id": "pets-05",
+  "name": "Gear Fox",
+  "order": 5,
+  "description": "Спутник робота с постоянным небольшим бонусом.",
+  "rarity": "epic",
+  "cost": 820,
+  "bonus": 0.08
+}

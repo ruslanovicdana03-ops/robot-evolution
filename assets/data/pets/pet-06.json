@@ -1,0 +1,9 @@
+{
+  "id": "pets-06",
+  "name": "Pulse Owl",
+  "order": 6,
+  "description": "Спутник робота с постоянным небольшим бонусом.",
+  "rarity": "legendary",
+  "cost": 1000,
+  "bonus": 0.095
+}

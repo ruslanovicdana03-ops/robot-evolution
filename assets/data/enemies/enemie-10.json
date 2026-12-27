@@ -1,0 +1,12 @@
+{
+  "id": "enemies-10",
+  "name": "Overseer Guard",
+  "order": 10,
+  "description": "Противник с характеристиками, наградой и рекомендуемой зоной.",
+  "zone": "zones-10",
+  "health": 715,
+  "damage": 41,
+  "xp": 118,
+  "credits": 87,
+  "rarity": "mythic"
+}

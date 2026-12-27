@@ -1,0 +1,10 @@
+{
+  "id": "quests-05",
+  "name": "Harbor Rescue",
+  "order": 5,
+  "description": "Задача исследования или боя с наградой.",
+  "objective": "Победи 4 разведчиков",
+  "target": 8,
+  "reward": 200,
+  "xp": 115
+}

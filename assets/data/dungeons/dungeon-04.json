@@ -1,0 +1,12 @@
+{
+  "id": "dungeons-04",
+  "name": "Void Labyrinth",
+  "order": 4,
+  "description": "Отдельное испытание с рекомендуемым уровнем и добычей.",
+  "level": 15,
+  "reward": 480,
+  "xp": 280,
+  "loot": [
+    "items-04"
+  ]
+}

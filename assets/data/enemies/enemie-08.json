@@ -1,0 +1,12 @@
+{
+  "id": "enemies-08",
+  "name": "Pulse Drone",
+  "order": 8,
+  "description": "Противник с характеристиками, наградой и рекомендуемой зоной.",
+  "zone": "zones-08",
+  "health": 565,
+  "damage": 33,
+  "xp": 94,
+  "credits": 69,
+  "rarity": "epic"
+}

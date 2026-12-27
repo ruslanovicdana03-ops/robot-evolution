@@ -1,0 +1,9 @@
+{
+  "id": "items-04",
+  "name": "Void Crystal",
+  "order": 4,
+  "description": "Материал или компонент для улучшения оборудования.",
+  "rarity": "rare",
+  "value": 50,
+  "stack": 99
+}

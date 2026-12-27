@@ -1,0 +1,11 @@
+{
+  "id": "weapons-04",
+  "name": "Cryo Cannon",
+  "order": 4,
+  "description": "Оружие с параметрами урона, дальности и стоимости.",
+  "damage": 73,
+  "range": 8,
+  "cooldown": 1.34,
+  "cost": 350,
+  "rarity": "uncommon"
+}

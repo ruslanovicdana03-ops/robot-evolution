@@ -1,0 +1,9 @@
+{
+  "id": "zones-10",
+  "name": "Singularity Gate",
+  "order": 10,
+  "description": "Регион мира со своим уровнем опасности и рекомендуемой силой.",
+  "level": 35,
+  "threat": "Экстремальная",
+  "recommendedPower": 1000
+}

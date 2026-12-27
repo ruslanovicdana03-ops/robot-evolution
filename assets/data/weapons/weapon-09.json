@@ -1,0 +1,11 @@
+{
+  "id": "weapons-09",
+  "name": "Nova Launcher",
+  "order": 9,
+  "description": "Оружие с параметрами урона, дальности и стоимости.",
+  "damage": 158,
+  "range": 5,
+  "cooldown": 1.7400000000000002,
+  "cost": 800,
+  "rarity": "legendary"
+}

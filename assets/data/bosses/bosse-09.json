@@ -1,0 +1,27 @@
+{
+  "id": "bosses-09",
+  "name": "Graveyard King",
+  "order": 9,
+  "description": "Босс с несколькими фазами боя и увеличенной наградой.",
+  "health": 8800,
+  "damage": 131,
+  "reward": 1250,
+  "xp": 1500,
+  "phases": [
+    {
+      "name": "Обычная",
+      "threshold": 1,
+      "attack": "Комбинированная атака"
+    },
+    {
+      "name": "Ярость",
+      "threshold": 0.55,
+      "attack": "Ускоренные атаки"
+    },
+    {
+      "name": "Последний рубеж",
+      "threshold": 0.2,
+      "attack": "Особая атака"
+    }
+  ]
+}

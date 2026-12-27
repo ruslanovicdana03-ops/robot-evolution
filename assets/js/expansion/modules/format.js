@@ -1,0 +1,1 @@
+export const escapeHTML=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));export const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));export const rarityColor=r=>({common:"#b8c6d8",uncommon:"#66d69b",rare:"#58b9ff",epic:"#b38cff",legendary:"#ffcb68",mythic:"#ff6d92"}[r]||"#b8c6d8");

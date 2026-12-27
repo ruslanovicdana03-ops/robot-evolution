@@ -1,0 +1,9 @@
+{
+  "id": "zones-02",
+  "name": "Scrap Desert",
+  "order": 2,
+  "description": "Регион мира со своим уровнем опасности и рекомендуемой силой.",
+  "level": 3,
+  "threat": "Низкая",
+  "recommendedPower": 200
+}

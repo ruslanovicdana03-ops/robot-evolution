@@ -1,0 +1,12 @@
+{
+  "id": "enemies-03",
+  "name": "Raider Mech",
+  "order": 3,
+  "description": "Противник с характеристиками, наградой и рекомендуемой зоной.",
+  "zone": "zones-03",
+  "health": 190,
+  "damage": 13,
+  "xp": 34,
+  "credits": 24,
+  "rarity": "uncommon"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "weapons-02",
+  "name": "Arc Rifle",
+  "order": 2,
+  "description": "Оружие с параметрами урона, дальности и стоимости.",
+  "damage": 39,
+  "range": 6,
+  "cooldown": 1.1800000000000002,
+  "cost": 170,
+  "rarity": "common"
+}

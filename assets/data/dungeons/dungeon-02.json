@@ -1,0 +1,12 @@
+{
+  "id": "dungeons-02",
+  "name": "Dune Vault",
+  "order": 2,
+  "description": "Отдельное испытание с рекомендуемым уровнем и добычей.",
+  "level": 7,
+  "reward": 280,
+  "xp": 160,
+  "loot": [
+    "items-02"
+  ]
+}

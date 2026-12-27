@@ -1,0 +1,9 @@
+{
+  "id": "pets-07",
+  "name": "Nova Sprite",
+  "order": 7,
+  "description": "Спутник робота с постоянным небольшим бонусом.",
+  "rarity": "mythic",
+  "cost": 1180,
+  "bonus": 0.11
+}

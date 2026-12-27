@@ -1,0 +1,10 @@
+{
+  "id": "quests-07",
+  "name": "Crystal Samples",
+  "order": 7,
+  "description": "Задача исследования или боя с наградой.",
+  "objective": "Победи охранника зоны",
+  "target": 5,
+  "reward": 270,
+  "xp": 155
+}

@@ -1,0 +1,1 @@
+export function unlockPet(s,p){if(s.pets.includes(p.id)||s.credits<(p.cost||0))return false;s.credits-=p.cost||0;s.pets.push(p.id);return true}export function petBonus(s,c){return c.pets.filter(p=>s.pets.includes(p.id)).reduce((n,p)=>n+(p.bonus||0),0)}

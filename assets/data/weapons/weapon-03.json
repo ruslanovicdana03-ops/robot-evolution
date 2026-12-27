@@ -1,0 +1,11 @@
+{
+  "id": "weapons-03",
+  "name": "Heavy Hammer",
+  "order": 3,
+  "description": "Оружие с параметрами урона, дальности и стоимости.",
+  "damage": 56,
+  "range": 7,
+  "cooldown": 1.26,
+  "cost": 260,
+  "rarity": "uncommon"
+}

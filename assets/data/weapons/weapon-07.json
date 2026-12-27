@@ -1,0 +1,11 @@
+{
+  "id": "weapons-07",
+  "name": "Rail Driver",
+  "order": 7,
+  "description": "Оружие с параметрами урона, дальности и стоимости.",
+  "damage": 124,
+  "range": 7,
+  "cooldown": 1.58,
+  "cost": 620,
+  "rarity": "epic"
+}

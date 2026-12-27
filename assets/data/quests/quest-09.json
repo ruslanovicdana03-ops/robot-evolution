@@ -1,0 +1,10 @@
+{
+  "id": "quests-09",
+  "name": "Lost Machines",
+  "order": 9,
+  "description": "Задача исследования или боя с наградой.",
+  "objective": "Победи 4 разведчиков",
+  "target": 7,
+  "reward": 340,
+  "xp": 195
+}

@@ -1,0 +1,1 @@
+export const bossPhases=b=>b.phases||[{name:"Обычная",threshold:1,attack:"Удар"}];export function phaseForHealth(b,r){return bossPhases(b).filter(p=>r<=p.threshold).sort((a,b)=>a.threshold-b.threshold)[0]||bossPhases(b)[0]}

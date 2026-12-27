@@ -1,0 +1,9 @@
+{
+  "id": "zones-08",
+  "name": "Storm Plateau",
+  "order": 8,
+  "description": "Регион мира со своим уровнем опасности и рекомендуемой силой.",
+  "level": 26,
+  "threat": "Высокая",
+  "recommendedPower": 800
+}

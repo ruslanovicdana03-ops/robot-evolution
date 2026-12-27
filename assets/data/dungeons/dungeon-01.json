@@ -1,0 +1,12 @@
+{
+  "id": "dungeons-01",
+  "name": "Scrap Tunnels",
+  "order": 1,
+  "description": "Отдельное испытание с рекомендуемым уровнем и добычей.",
+  "level": 3,
+  "reward": 180,
+  "xp": 100,
+  "loot": [
+    "items-01"
+  ]
+}

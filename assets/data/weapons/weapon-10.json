@@ -1,0 +1,11 @@
+{
+  "id": "weapons-10",
+  "name": "Core Breaker",
+  "order": 10,
+  "description": "Оружие с параметрами урона, дальности и стоимости.",
+  "damage": 175,
+  "range": 6,
+  "cooldown": 1.82,
+  "cost": 890,
+  "rarity": "mythic"
+}

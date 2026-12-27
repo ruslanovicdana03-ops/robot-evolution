@@ -1,0 +1,11 @@
+{
+  "id": "weapons-01",
+  "name": "Pulse Blaster",
+  "order": 1,
+  "description": "Оружие с параметрами урона, дальности и стоимости.",
+  "damage": 22,
+  "range": 5,
+  "cooldown": 1.1,
+  "cost": 80,
+  "rarity": "common"
+}

@@ -1,0 +1,1 @@
+export function dailyMission(date,s){return{date,claimed:s.dailyClaimed===date,reward:120,goal:"Победить 3 роботов",progress:0}}export function claimDaily(s,date){if(s.dailyClaimed===date)return false;s.dailyClaimed=date;s.credits+=120;return true}

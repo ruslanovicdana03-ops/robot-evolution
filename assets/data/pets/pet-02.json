@@ -1,0 +1,9 @@
+{
+  "id": "pets-02",
+  "name": "Spark Drone",
+  "order": 2,
+  "description": "Спутник робота с постоянным небольшим бонусом.",
+  "rarity": "uncommon",
+  "cost": 280,
+  "bonus": 0.035
+}

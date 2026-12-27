@@ -1,0 +1,10 @@
+{
+  "id": "quests-02",
+  "name": "Desert Sweep",
+  "order": 2,
+  "description": "Задача исследования или боя с наградой.",
+  "objective": "Собери 6 деталей",
+  "target": 5,
+  "reward": 95,
+  "xp": 55
+}

@@ -1,0 +1,27 @@
+{
+  "id": "bosses-10",
+  "name": "Singularity Core",
+  "order": 10,
+  "description": "Босс с несколькими фазами боя и увеличенной наградой.",
+  "health": 9750,
+  "damage": 143,
+  "reward": 1375,
+  "xp": 1650,
+  "phases": [
+    {
+      "name": "Обычная",
+      "threshold": 1,
+      "attack": "Комбинированная атака"
+    },
+    {
+      "name": "Ярость",
+      "threshold": 0.55,
+      "attack": "Ускоренные атаки"
+    },
+    {
+      "name": "Последний рубеж",
+      "threshold": 0.2,
+      "attack": "Особая атака"
+    }
+  ]
+}

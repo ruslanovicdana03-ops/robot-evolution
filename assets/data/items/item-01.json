@@ -1,0 +1,9 @@
+{
+  "id": "items-01",
+  "name": "Scrap Metal",
+  "order": 1,
+  "description": "Материал или компонент для улучшения оборудования.",
+  "rarity": "common",
+  "value": 5,
+  "stack": 99
+}

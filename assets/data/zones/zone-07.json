@@ -1,0 +1,9 @@
+{
+  "id": "zones-07",
+  "name": "Crystal Basin",
+  "order": 7,
+  "description": "Регион мира со своим уровнем опасности и рекомендуемой силой.",
+  "level": 22,
+  "threat": "Высокая",
+  "recommendedPower": 700
+}

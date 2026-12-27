@@ -1,0 +1,9 @@
+{
+  "id": "zones-01",
+  "name": "Green Valley",
+  "order": 1,
+  "description": "Регион мира со своим уровнем опасности и рекомендуемой силой.",
+  "level": 1,
+  "threat": "Низкая",
+  "recommendedPower": 100
+}

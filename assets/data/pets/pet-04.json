@@ -1,0 +1,9 @@
+{
+  "id": "pets-04",
+  "name": "Void Mite",
+  "order": 4,
+  "description": "Спутник робота с постоянным небольшим бонусом.",
+  "rarity": "epic",
+  "cost": 640,
+  "bonus": 0.065
+}

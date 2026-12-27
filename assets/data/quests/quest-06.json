@@ -1,0 +1,10 @@
+{
+  "id": "quests-06",
+  "name": "Ashland Survey",
+  "order": 6,
+  "description": "Задача исследования или боя с наградой.",
+  "objective": "Собери 6 деталей",
+  "target": 4,
+  "reward": 235,
+  "xp": 135
+}

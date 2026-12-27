@@ -1,0 +1,9 @@
+{
+  "id": "items-08",
+  "name": "Ancient Gear",
+  "order": 8,
+  "description": "Материал или компонент для улучшения оборудования.",
+  "rarity": "legendary",
+  "value": 110,
+  "stack": 99
+}

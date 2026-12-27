@@ -1,0 +1,27 @@
+{
+  "id": "bosses-03",
+  "name": "Frost Warden",
+  "order": 3,
+  "description": "Босс с несколькими фазами боя и увеличенной наградой.",
+  "health": 3100,
+  "damage": 59,
+  "reward": 500,
+  "xp": 600,
+  "phases": [
+    {
+      "name": "Обычная",
+      "threshold": 1,
+      "attack": "Комбинированная атака"
+    },
+    {
+      "name": "Ярость",
+      "threshold": 0.55,
+      "attack": "Ускоренные атаки"
+    },
+    {
+      "name": "Последний рубеж",
+      "threshold": 0.2,
+      "attack": "Особая атака"
+    }
+  ]
+}

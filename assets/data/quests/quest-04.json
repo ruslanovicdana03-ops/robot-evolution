@@ -1,0 +1,10 @@
+{
+  "id": "quests-04",
+  "name": "Void Signal",
+  "order": 4,
+  "description": "Задача исследования или боя с наградой.",
+  "objective": "Активируй маяк",
+  "target": 7,
+  "reward": 165,
+  "xp": 95
+}

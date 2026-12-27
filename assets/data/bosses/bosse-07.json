@@ -1,0 +1,27 @@
+{
+  "id": "bosses-07",
+  "name": "Crystal Hydra",
+  "order": 7,
+  "description": "Босс с несколькими фазами боя и увеличенной наградой.",
+  "health": 6900,
+  "damage": 107,
+  "reward": 1000,
+  "xp": 1200,
+  "phases": [
+    {
+      "name": "Обычная",
+      "threshold": 1,
+      "attack": "Комбинированная атака"
+    },
+    {
+      "name": "Ярость",
+      "threshold": 0.55,
+      "attack": "Ускоренные атаки"
+    },
+    {
+      "name": "Последний рубеж",
+      "threshold": 0.2,
+      "attack": "Особая атака"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "zones-03",
+  "name": "Frost Factory",
+  "order": 3,
+  "description": "Регион мира со своим уровнем опасности и рекомендуемой силой.",
+  "level": 7,
+  "threat": "Низкая",
+  "recommendedPower": 300
+}

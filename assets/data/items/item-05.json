@@ -1,0 +1,9 @@
+{
+  "id": "items-05",
+  "name": "Copper Coil",
+  "order": 5,
+  "description": "Материал или компонент для улучшения оборудования.",
+  "rarity": "rare",
+  "value": 65,
+  "stack": 99
+}
