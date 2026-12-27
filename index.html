@@ -2,7 +2,7 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#09121b"><title>ROBOT EVOLUTION</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="assets/css/style.css"></head>
 <body><div id="game"></div>
 <div id="loading" class="loading"><div class="loader-core">R</div><b>ROBOT EVOLUTION</b><span>ЗАГРУЗКА МИРА...</span></div>
-<div id="menu" class="screen"><div class="menu-bg"></div><div class="menu-content"><div class="eyebrow">A LIVING ROBOT UNIVERSE</div><div class="logo">ROBOT<br><span>EVOLUTION</span></div><p class="subtitle">УБИВАЙ. СОБИРАЙ. ЭВОЛЮЦИОНИРУЙ.</p><div class="preview-stats"><div><b id="menuLevel">1</b><small>УРОВЕНЬ</small></div><div><b id="menuWorld">1 / 5</b><small>МИР</small></div><div><b id="menuKills">0</b><small>УБИЙСТВА</small></div></div><button id="play" class="main-btn">ИГРАТЬ <span>➜</span></button><button id="worldsOpen" class="ghost-btn">МИРЫ И ЭВОЛЮЦИИ</button><div class="menu-bottom">ПРОГРЕСС СОХРАНЯЕТСЯ НА ЭТОМ УСТРОЙСТВЕ</div></div></div>
+<div id="menu" class="screen"><div class="menu-bg"></div><div class="menu-content"><div class="eyebrow">A LIVING ROBOT UNIVERSE</div><div class="logo">ROBOT<br><span>EVOLUTION</span></div><p class="subtitle">УБИВАЙ. СОБИРАЙ. ЭВОЛЮЦИОНИРУЙ.</p><div class="preview-stats"><div><b id="menuLevel">1</b><small>УРОВЕНЬ</small></div><div><b id="menuWorld">1 / 5</b><small>МИР</small></div><div><b id="menuKills">0</b><small>УБИЙСТВА</small></div></div><button id="play" class="main-btn" type="button" onclick="window.__robotPlayFallback&&window.__robotPlayFallback()">ИГРАТЬ <span>➜</span></button><button id="worldsOpen" class="ghost-btn">МИРЫ И ЭВОЛЮЦИИ</button><div class="menu-bottom">ПРОГРЕСС СОХРАНЯЕТСЯ НА ЭТОМ УСТРОЙСТВЕ</div></div></div>
 <div id="hud" class="hidden"><header class="topbar"><div class="player-mini"><div class="avatar-icon">⚙</div><div><b id="playerName">SCRAP BOT</b><small>РОБОТ-ИССЛЕДОВАТЕЛЬ</small></div></div><div class="world-label"><small>ТЕКУЩИЙ МИР</small><b id="worldName">ЗЕЛЁНЫЕ РАВНИНЫ</b></div><button id="pause" class="pause-btn">Ⅱ</button></header>
 <div class="stats-panel"><div class="level-row"><b>LVL <span id="level">1</span></b><span id="xpText">0 / 40 XP</span></div><div class="xpbar"><i id="xpFill"></i></div><div class="health-row"><span>❤ <b id="hpText">100 / 100</b></span><span>⚙ <b id="coins">0</b></span></div><div class="hpbar"><i id="hpFill"></i></div></div>
 <div id="bossHud" class="boss-hud hidden"><div><b id="bossTitle">СТРАЖ МИРА</b><span>БОСС</span></div><div class="boss-bar"><i id="bossFill"></i></div></div><div class="right-info"><div class="mini-stat"><small>УБИЙСТВА</small><b id="kills">0</b></div><div class="mini-stat"><small>ЭВОЛЮЦИЯ</small><b id="evoName">SCRAP</b></div></div>
@@ -13,6 +13,20 @@
 <div id="pauseScreen" class="modal hidden"><div class="modal-card"><div class="eyebrow">СИСТЕМА ОСТАНОВЛЕНА</div><h2>ПАУЗА</h2><button id="resume" class="main-btn">ПРОДОЛЖИТЬ</button><button id="home" class="ghost-btn">В МЕНЮ</button></div></div>
 <div id="worldScreen" class="modal hidden"><div class="modal-card worlds-card"><button id="worldClose" class="close">×</button><div class="eyebrow">ПУТЬ ЭВОЛЮЦИИ</div><h2>МИРЫ</h2><div id="worldList"></div></div></div>
 <div id="toast"></div><script>
+window.__robotPlayFallback=function(){
+  var loader=document.getElementById("loading");
+  var menu=document.getElementById("menu");
+  var hud=document.getElementById("hud");
+  if(loader)loader.classList.add("hidden");
+  if(menu)menu.classList.add("hidden");
+  if(hud)hud.classList.remove("hidden");
+  if(typeof window.__robotGameReady!=="boolean"||!window.__robotGameReady){
+    var toast=document.getElementById("toast");
+    if(toast){toast.textContent="ИГРОВОЙ ДВИЖОК НЕ ЗАПУСТИЛСЯ. ОБНОВИ СТРАНИЦУ.";toast.classList.add("show");}
+  }
+};
+</script>
+<script>
 (function(){
   const sources=[
     "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js",
