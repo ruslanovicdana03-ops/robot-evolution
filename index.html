@@ -68,9 +68,9 @@ function robot(color,scale=1){
 }
 const player=robot(FORMS[form].color,FORMS[form].scale);scene.add(player);player.position.set(0,0,0);
 let enemies=[];
-function spawnEnemy(index,x,z){const data=ENEMIES[index];const mesh=robot(data.color,data.scale);mesh.position.set(x,0,z);scene.add(mesh);const e={mesh,data,hp:data.hp,max:data.hp,hit:0};enemies.push(e);return e;}
+function spawnEnemy(index,x,z){const data=ENEMIES[index];const mesh=robot(data.color,data.scale);mesh.position.set(x,0,z);scene.add(mesh);const e={mesh,data,hp:data.hp,max:data.hp,hit:0,attackTimer:0};enemies.push(e);return e;}
 for(let i=0;i<13;i++){const a=i/13*Math.PI*2,r=9+Math.random()*10;spawnEnemy(Math.floor(Math.random()*3),Math.cos(a)*r,Math.sin(a)*r);}
-function saveGame(){localStorage.setItem('robotEvolutionSave',JSON.stringify({xp,form}));}
+function saveGame(){try{localStorage.setItem('robotEvolutionSave',JSON.stringify({xp,form}));}catch(e){showToast('SAVE UNAVAILABLE');}}
 function showToast(t){$('toast').textContent=t;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),1500);}
 function updateUI(){
  const f=FORMS[form],next=FORMS[form+1];maxHp=f.hp;damage=f.dmg;level=form+1;
@@ -87,7 +87,7 @@ let yaw=0,drag=null;renderer.domElement.addEventListener('pointerdown',e=>{drag=
 const clock=new THREE.Clock();function loop(){requestAnimationFrame(loop);const dt=Math.min(clock.getDelta(),.04);attackCd=Math.max(0,attackCd-dt);
  let ix=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0)+joy.x,iz=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0)+joy.y;const len=Math.hypot(ix,iz);if(len>1){ix/=len;iz/=len;}
  const forward=new THREE.Vector3(Math.sin(yaw),0,Math.cos(yaw)),right=new THREE.Vector3(Math.cos(yaw),0,-Math.sin(yaw));player.position.addScaledVector(forward,iz*dt*7);player.position.addScaledVector(right,ix*dt*7);player.position.x=THREE.MathUtils.clamp(player.position.x,-45,45);player.position.z=THREE.MathUtils.clamp(player.position.z,-45,45);if(len>.08)player.rotation.y=Math.atan2(ix,iz)+yaw;
- for(const e of enemies){const d=e.mesh.position.distanceTo(player.position);if(d>2.1&&d<16){const dir=player.position.clone().sub(e.mesh.position).normalize();e.mesh.position.addScaledVector(dir,dt*(e.data.scale>1.2?1.1:1.5));e.mesh.rotation.y=Math.atan2(dir.x,dir.z);}if(e.hit>0){e.hit-=dt;e.mesh.position.y=Math.max(0,e.mesh.position.y-dt*1.2);}if(d<2.2&&Math.random()<dt*.45){hp=Math.max(0,hp-e.data.dmg);if(hp===0){hp=maxHp;player.position.set(0,0,0);showToast('REPAIRED · BACK TO BASE');}updateUI();}}
+ for(const e of enemies){const d=e.mesh.position.distanceTo(player.position);e.attackTimer=Math.max(0,e.attackTimer-dt);if(d>2.1&&d<16){const dir=player.position.clone().sub(e.mesh.position).normalize();e.mesh.position.addScaledVector(dir,dt*(e.data.scale>1.2?1.1:1.5));e.mesh.rotation.y=Math.atan2(dir.x,dir.z);}if(e.hit>0){e.hit-=dt;e.mesh.position.y=Math.max(0,e.mesh.position.y-dt*1.2);}if(d<2.2&&e.attackTimer===0){e.attackTimer=1.1;hp=Math.max(0,hp-e.data.dmg);if(hp===0){hp=maxHp;player.position.set(0,0,0);showToast('REPAIRED · BACK TO BASE');}updateUI();}}
  let target=player.position.clone().add(new THREE.Vector3(-Math.sin(yaw)*8,6,-Math.cos(yaw)*8));camera.position.lerp(target,.09);camera.lookAt(player.position.x,1.1,player.position.z);
  let nearest=null,nd=999;for(const e of enemies){const d=e.mesh.position.distanceTo(player.position);if(d<nd){nd=d;nearest=e;}}if(nearest&&nd<18){$('enemyHud').style.display='block';$('enemyName').textContent=nearest.data.name;$('enemyBar').style.width=Math.max(0,nearest.hp/nearest.max*100)+'%';$('enemyHp').textContent=Math.max(0,Math.ceil(nearest.hp))+' / '+nearest.max+' HP';}else $('enemyHud').style.display='none';
  renderer.render(scene,camera);}
