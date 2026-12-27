@@ -1,0 +1,9 @@
+{
+  "name": "Robot Evolution",
+  "short_name": "Robot Evo",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#081321",
+  "theme_color": "#080f1d",
+  "icons": []
+}
