@@ -1,36 +1,30 @@
-# ROBOT EVOLUTION
+# MECH//ASCENT
 
-A browser-based 3D robot action game built with Three.js.
+A rebuilt 3D robot survival game for browser, phone, and tablet. The old open-world prototype has been replaced with a wave-based arena roguelite.
 
 ## Play
 
-Enable GitHub Pages in **Settings → Pages → Deploy from a branch → main → /(root)**.
+GitHub Pages: https://ruslanovicdana03-ops.github.io/robot-evolution/
 
-Published game:
-https://ruslanovicdana03-ops.github.io/robot-evolution/
+Enable **Settings → Pages → Deploy from a branch → main → /(root)** if Pages is not already enabled.
 
-## Gameplay
+## New game loop
 
-- Explore 10 themed zones, each with a recommended level.
-- Defeat zone-specific enemy robots to earn XP and credits.
-- Level up through XP thresholds and unlock 10 robot evolutions.
-- Fight boss robots with escalating combat phases.
-- Upgrade attack damage and armor in the Robot Workshop.
-- Use Laser, Pulse, Shield, Dash, and Jump abilities.
-- Complete recurring defeat missions for extra credits.
+- Survive escalating enemy waves in a 3D combat arena.
+- Automatic target acquisition and projectile combat.
+- Scout, tank, sniper, and Warden boss enemy classes.
+- Boss encounter every fifth wave, with radial projectile attacks.
+- Collect XP and salvage dropped by defeated enemies.
+- Level up and choose one of three randomized combat modules.
+- Permanent garage upgrades for chassis, weapon output, and salvage range.
+- Four rotating arena environments.
+- Dash, EMP pulse, and nano-repair abilities.
+- Local save for garage upgrades, scrap bank, best wave, and run count.
 
 ## Controls
 
-**Phone / tablet**
-- Left virtual joystick: move.
-- Drag the open 3D view: rotate the camera.
-- ATTACK: melee attack.
-- LASER / PULSE / SHIELD: special abilities.
-- DASH / JUMP: movement abilities.
+**Touch:** left joystick to move; right-side buttons for Dash, Pulse, and Repair.
 
-**Computer**
-- WASD or arrow keys: move.
-- Space: attack.
-- Drag the 3D view: rotate the camera.
+**Keyboard:** WASD or arrow keys to move; Space to dash; Q for Pulse; E for Repair.
 
-Progress is saved locally in the browser on the same device. The 3D engine loads from jsDelivr, so an internet connection is required.
+The mech automatically fires at the nearest enemy in range. Progress is stored locally in the browser. Three.js loads from jsDelivr and requires an internet connection.
