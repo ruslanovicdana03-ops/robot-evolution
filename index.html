@@ -14,17 +14,17 @@
 <div id="worldScreen" class="modal hidden"><div class="modal-card worlds-card"><button id="worldClose" class="close">×</button><div class="eyebrow">ПУТЬ ЭВОЛЮЦИИ</div><h2>МИРЫ</h2><div id="worldList"></div></div></div>
 <div id="toast"></div><script>
 window.__robotPlayFallback=function(){
-  var loader=document.getElementById("loading");
-  var menu=document.getElementById("menu");
-  var hud=document.getElementById("hud");
-  if(loader)loader.classList.add("hidden");
-  if(menu)menu.classList.add("hidden");
-  if(hud)hud.classList.remove("hidden");
-  if(typeof window.__robotGameReady!=="boolean"||!window.__robotGameReady){
-    var toast=document.getElementById("toast");
-    if(toast){toast.textContent="ИГРОВОЙ ДВИЖОК НЕ ЗАПУСТИЛСЯ. ОБНОВИ СТРАНИЦУ.";toast.classList.add("show");}
-  }
+  if(window.__robotGameReady)return;
+  var toast=document.getElementById("toast");
+  if(toast){toast.textContent="ИГРА НЕ ЗАГРУЗИЛАСЬ. ПРОВЕРЬ ИНТЕРНЕТ И ОБНОВИ СТРАНИЦУ.";toast.classList.add("show");}
 };
+window.addEventListener("load",function(){
+  setTimeout(function(){
+    if(window.__robotGameReady)return;
+    var loader=document.getElementById("loading");
+    if(loader)loader.classList.add("hidden");
+  },12000);
+});
 </script>
 <script>
 (function(){
