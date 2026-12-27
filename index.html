@@ -1,11 +1,36 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#07111d"><title>ROBOT EVOLUTION · OPEN WORLD</title><link rel="stylesheet" href="assets/css/style.css"><link rel="stylesheet" href="assets/css/expansion.css"><link rel="manifest" href="manifest.webmanifest"></head>
-<body><div id="game"></div><div class="hud">
-<header class="top"><div class="brand panel"><b><span>ROBOT</span> EVOLUTION</b><small>OPEN WORLD · MECH SURVIVAL</small></div><section class="stats panel"><div class="line"><span>LEVEL <b id="level">1</b></span><b id="form">ROOKIE</b></div><div class="line"><span>INTEGRITY</span><b id="hp">125 / 125</b></div><div class="bar"><i id="hpbar" class="hp"></i></div><div class="line"><span>EXPERIENCE</span><b id="xp">0 / 58</b></div><div class="bar"><i id="xpbar" class="xp"></i></div><div class="line"><span>CREDITS</span><b id="coins">0 CR</b></div></section></header>
-<div class="zone panel" id="zone">VERDANT FRONTIER</div><section class="enemybar panel" id="enemybar"><b id="enemyname">HOSTILE</b><div class="bar"><i id="enemyhpbar" class="enemyhp"></i></div><small id="enemyhp">0 / 0</small></section>
-<nav class="menu"><button id="shopBtn">ENGINEERING BAY</button><button id="saveBtn">SAVE</button></nav>
-<section class="quest panel"><b>BOUNTY CONTRACT</b><span id="questText">Defeat 5 machines</span><div class="bar"><i id="questbar" class="xp"></i></div><small id="questCount">0 / 5</small></section>
-<div class="bottom"><div class="stick" id="stick"><div id="knob" class="knob"></div></div><div class="combat"><button id="pulse" class="skill">PULSE<small>AREA</small></button><button id="laser" class="skill">LASER<small>BEAM</small></button><button id="shield" class="skill">SHIELD<small>GUARD</small></button><button id="dash" class="skill">DASH</button><button id="jump" class="skill">JUMP</button><button id="hit" class="attack">ATTACK</button></div></div>
-<button id="portalBtn" class="portal">PORTAL</button><div class="hint">WASD / joystick · drag to rotate · defeat Warden to unlock next world</div><div id="toast" class="toast"></div>
-<div id="modal" class="modal"><div class="card"><button id="close" class="close">✕</button><h2 id="modalTitle">ENGINEERING BAY</h2><p id="modalText">Upgrade your mech.</p><div id="shopItems"></div></div></div>
-</div><script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script><script src="assets/js/game.js" defer></script><script src="assets/js/pwa.js" defer></script><script type="module" src="assets/js/expansion/modules/boot.js"></script></body></html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#080d18"><title>MECH//ASCENT</title><link rel="stylesheet" href="assets/css/style.css"></head>
+<body>
+<div id="stage"></div>
+<div id="menu" class="screen">
+ <div class="menu-noise"></div><div class="menu-content">
+  <div class="eyebrow">ROBOT EVOLUTION PROJECT · SECTOR 00</div><h1>MECH<span>//</span><br>ASCENT</h1>
+  <p class="tagline">BUILD. SURVIVE. EVOLVE.</p>
+  <div class="menu-stats"><div><b id="bestWave">0</b><small>BEST WAVE</small></div><div><b id="bankScrap">0</b><small>SCRAP BANK</small></div><div><b id="runs">0</b><small>RUNS</small></div></div>
+  <button id="playBtn" class="primary">DEPLOY MECH <span>↗</span></button>
+  <button id="garageBtn" class="secondary">MECH GARAGE</button>
+  <div class="menu-foot">SURVIVAL PROTOCOL // BUILD 01.01</div>
+ </div>
+</div>
+<div id="hud" class="hidden">
+ <header class="hud-top">
+  <div class="brand"><span class="brand-mark">M</span><div><b>MECH//ASCENT</b><small id="arenaName">TRAINING YARD</small></div></div>
+  <div class="wave-box"><small>WAVE</small><b id="wave">01</b></div>
+  <div class="resources"><span>◆ <b id="scrap">0</b></span><button id="pauseBtn" aria-label="Pause">Ⅱ</button></div>
+ </header>
+ <section class="player-panel">
+  <div class="panel-row"><b>INTEGRITY</b><span id="hpText">100 / 100</span></div><div class="meter"><i id="hpFill"></i></div>
+  <div class="panel-row"><b>EVOLUTION <span id="level">01</span></b><span id="xpText">0 / 50 XP</span></div><div class="meter xp-meter"><i id="xpFill"></i></div>
+ </section>
+ <section id="bossPanel" class="boss-panel hidden"><div><b id="bossName">WARDEN</b><span>BOSS UNIT</span></div><div class="meter"><i id="bossFill"></i></div></section>
+ <div id="waveNotice" class="wave-notice"></div>
+ <div class="mobile-controls"><div id="joystick" class="joystick"><div id="joyKnob"></div></div><div class="actions"><button id="dashBtn" class="action">DASH<small>SPACE</small></button><button id="pulseBtn" class="action">PULSE<small>Q</small></button><button id="repairBtn" class="action">REPAIR<small>E</small></button></div></div>
+ <div class="desktop-help">WASD / ARROWS · SPACE DASH · Q PULSE · E REPAIR</div>
+</div>
+<div id="pauseScreen" class="overlay hidden"><div class="dialog"><div class="eyebrow">SYSTEM HALTED</div><h2>PAUSED</h2><button id="resumeBtn" class="primary">RESUME</button><button id="quitBtn" class="secondary">ABORT RUN</button></div></div>
+<div id="upgradeScreen" class="overlay hidden"><div class="upgrade-dialog"><div class="eyebrow">EVOLUTION DETECTED</div><h2>CHOOSE AN UPGRADE</h2><p>Your mech is adapting. Pick one module.</p><div id="upgradeCards" class="upgrade-cards"></div></div></div>
+<div id="garageScreen" class="overlay hidden"><div class="dialog garage-dialog"><button id="garageClose" class="xbtn">×</button><div class="eyebrow">MECH CONFIGURATION</div><h2>GARAGE</h2><p class="bankline">AVAILABLE SCRAP <b id="garageScrap">0</b></p><div id="garageItems"></div></div></div>
+<div id="endScreen" class="overlay hidden"><div class="dialog"><div class="eyebrow">RUN TERMINATED</div><h2 id="endTitle">MECH DESTROYED</h2><div class="result-grid"><div><b id="endWave">0</b><small>WAVE</small></div><div><b id="endKills">0</b><small>ELIMINATIONS</small></div><div><b id="endScrap">0</b><small>SCRAP EARNED</small></div></div><button id="againBtn" class="primary">DEPLOY AGAIN</button><button id="homeBtn" class="secondary">MAIN MENU</button></div></div>
+<div id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script><script src="assets/js/game.js" defer></script>
+</body></html>
