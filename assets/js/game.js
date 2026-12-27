@@ -1,5 +1,23 @@
 (()=>{'use strict';
 const $=id=>document.getElementById(id),THREE=window.THREE;
+let gameStarted=false;
+function startGame(){
+  gameStarted=true;
+  const menu=$('menu'),hud=$('hud'),loading=$('loading');
+  if(menu)menu.classList.add('hidden');
+  if(hud)hud.classList.remove('hidden');
+  if(loading)loading.classList.add('hidden');
+  if(typeof paused!=='undefined')paused=false;
+  if(typeof updateHud==='function')updateHud();
+}
+const playButton=$('play');
+if(playButton)playButton.addEventListener('click',startGame);
+window.addEventListener('error',e=>{
+  const loading=$('loading');
+  if(loading){loading.classList.remove('hidden');loading.innerHTML='<b>ОШИБКА ЗАПУСКА</b><span>'+String(e.message||'Неизвестная ошибка').slice(0,140)+'</span>';}
+  console.error('Robot Evolution runtime error:',e.error||e.message);
+});
+
 if(!THREE){$('loading').innerHTML='<b>НЕ УДАЛОСЬ ЗАГРУЗИТЬ 3D</b><span>ПРОВЕРЬ ПОДКЛЮЧЕНИЕ К ИНТЕРНЕТУ</span>';return}
 const clamp=THREE.MathUtils.clamp,rand=(a,b)=>a+Math.random()*(b-a),pick=a=>a[Math.floor(Math.random()*a.length)];
 const STORE='robotEvolutionWorldSaveV2';
@@ -77,7 +95,7 @@ function damagePlayer(n){save.hp=Math.max(0,save.hp-n);updateHud();if(save.hp<=0
 function dash(){if(paused||dead||dashCooldown>0)return;dashCooldown=2.2;dashTimer=.22;toast('ТУРБО-РЫВОК')}
 let dashTimer=0;
 function showWorlds(){const list=$('worldList');list.innerHTML=worlds.map((w,i)=>'<div class="world-item '+(save.level<w.level?'locked':'')+'"><div class="world-color" style="background:linear-gradient(135deg,#'+w.grass.toString(16).padStart(6,'0')+',#'+w.ground.toString(16).padStart(6,'0')+')"></div><div><b>'+(i+1)+'. '+w.name+'</b><small>'+(save.level>=w.level?'ОТКРЫТ':'ОТКРОЕТСЯ НА '+w.level+' УРОВНЕ')+'</small></div><em>'+(save.level>=w.level?'✓':'🔒')+'</em></div>').join('');$('worldScreen').classList.remove('hidden')}
-$('play').onclick=()=>{$('menu').classList.add('hidden');$('hud').classList.remove('hidden');paused=false;updateHud();toast('УБИВАЙ РОБОТОВ И СОБИРАЙ XP')};$('worldsOpen').onclick=showWorlds;$('worldClose').onclick=()=>$('worldScreen').classList.add('hidden');$('pause').onclick=()=>{paused=true;$('pauseScreen').classList.remove('hidden')};$('resume').onclick=()=>{paused=false;$('pauseScreen').classList.add('hidden')};$('home').onclick=()=>{paused=false;$('pauseScreen').classList.add('hidden');$('hud').classList.add('hidden');$('menu').classList.remove('hidden');persist()};$('attack').onpointerdown=e=>{e.preventDefault();attack()};$('dash').onpointerdown=e=>{e.preventDefault();dash()};
+$('play').onclick=()=>{startGame();toast('УБИВАЙ РОБОТОВ И СОБИРАЙ XP')};$('worldsOpen').onclick=showWorlds;$('worldClose').onclick=()=>$('worldScreen').classList.add('hidden');$('pause').onclick=()=>{paused=true;$('pauseScreen').classList.remove('hidden')};$('resume').onclick=()=>{paused=false;$('pauseScreen').classList.add('hidden')};$('home').onclick=()=>{paused=false;$('pauseScreen').classList.add('hidden');$('hud').classList.add('hidden');$('menu').classList.remove('hidden');persist()};$('attack').onpointerdown=e=>{e.preventDefault();attack()};$('dash').onpointerdown=e=>{e.preventDefault();dash()};
 const joyEl=$('joystick'),knob=$('knob');function joyMove(e){const r=joyEl.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2,l=Math.hypot(dx,dy),k=Math.min(1,l/35);joy={x:l?dx/l*k:0,y:l?dy/l*k:0};knob.style.transform='translate('+joy.x*27+'px,'+joy.y*27+'px)'}function joyStop(){joyId=null;joy={x:0,y:0};knob.style.transform='translate(0,0)'}joyEl.onpointerdown=e=>{joyId=e.pointerId;joyEl.setPointerCapture(joyId);joyMove(e)};joyEl.onpointermove=e=>{if(e.pointerId===joyId)joyMove(e)};joyEl.onpointerup=joyStop;joyEl.onpointercancel=joyStop;
 onkeydown=e=>{keys[e.key.toLowerCase()]=true;if(e.code==='Space'){e.preventDefault();dash()}if(e.key==='Escape'){paused=!paused;$('pauseScreen').classList.toggle('hidden',!paused)}};onkeyup=e=>keys[e.key.toLowerCase()]=false;renderer.domElement.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&$('hud').classList.contains('hidden')===false)attack()});
 const clock=new THREE.Clock();let lastAuto=0;
