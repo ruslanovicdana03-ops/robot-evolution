@@ -1,18 +1,11 @@
 <!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<meta name="theme-color" content="#080f1d"><title>ROBOT EVOLUTION | 3D Simulator</title>
-<link rel="stylesheet" href="assets/css/style.css"><link rel="stylesheet" href="assets/css/expansion.css"><link rel="manifest" href="manifest.webmanifest"></head>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#07111d"><title>ROBOT EVOLUTION · OPEN WORLD</title><link rel="stylesheet" href="assets/css/style.css"><link rel="stylesheet" href="assets/css/expansion.css"><link rel="manifest" href="manifest.webmanifest"></head>
 <body><div id="game"></div><div class="hud">
-<div class="top"><div class="panel brand"><strong><span>ROBOT</span> EVOLUTION</strong><small>EXPLORE · FIGHT · UPGRADE</small></div>
-<div class="panel stats"><div class="rowline"><span>LEVEL <b id="level">1</b></span><b id="form">ROOKIE</b></div><div class="rowline"><span>HEALTH</span><b id="hp">100 / 100</b></div><div class="bar"><div class="fill hpfill" id="hpbar"></div></div><div class="rowline"><span>EXPERIENCE</span><b id="xp">0 / 30</b></div><div class="bar"><div class="fill xpfill" id="xpbar"></div></div><div class="rowline"><span>ENERGY</span><b id="coins">0 CR</b></div></div></div>
-<div class="zone" id="zone">01 · GREEN VALLEY <em>SAFE ZONE</em></div><div class="panel enemybar" id="enemybar"><b id="enemyname">SCOUT BOT</b><div class="bar"><div class="fill enemyfill" id="enemyhpbar"></div></div><small id="enemyhp">0 / 0 HP</small></div>
-<div class="menu"><button class="menuBtn" id="shopBtn">UPGRADES</button><button class="menuBtn" id="saveBtn">SAVE</button></div>
-<div class="panel quest"><b>ACTIVE MISSION</b><span id="questText">Defeat 5 robots</span><div class="bar"><div class="fill xpfill" id="questbar" style="width:0%"></div></div><small id="questCount">0 / 5</small></div>
-<div class="bottom"><div class="stick" id="stick"><div class="knob" id="knob"></div></div><div class="actions"><button class="action secondary" id="dash">DASH</button><button class="action secondary" id="jump">JUMP</button><button class="action" id="hit">ATTACK</button></div></div>
-<div class="hint">WASD / joystick · drag to rotate camera · attack near enemies</div><div class="toast" id="toast"></div>
-<div class="modal" id="modal"><div class="card"><button class="close" id="close">✕</button><h2 id="modalTitle">ROBOT LAB</h2><p id="modalText">Upgrade your combat systems.</p><div id="shopItems"></div></div></div>
-</div>
-<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
-<script src="assets/js/game.js" defer></script><script src="assets/js/pwa.js" defer></script><script type="module" src="assets/js/expansion/modules/boot.js"></script></body></html>
+<header class="top"><div class="brand panel"><b><span>ROBOT</span> EVOLUTION</b><small>OPEN WORLD · MECH SURVIVAL</small></div><section class="stats panel"><div class="line"><span>LEVEL <b id="level">1</b></span><b id="form">ROOKIE</b></div><div class="line"><span>INTEGRITY</span><b id="hp">125 / 125</b></div><div class="bar"><i id="hpbar" class="hp"></i></div><div class="line"><span>EXPERIENCE</span><b id="xp">0 / 58</b></div><div class="bar"><i id="xpbar" class="xp"></i></div><div class="line"><span>CREDITS</span><b id="coins">0 CR</b></div></section></header>
+<div class="zone panel" id="zone">VERDANT FRONTIER</div><section class="enemybar panel" id="enemybar"><b id="enemyname">HOSTILE</b><div class="bar"><i id="enemyhpbar" class="enemyhp"></i></div><small id="enemyhp">0 / 0</small></section>
+<nav class="menu"><button id="shopBtn">ENGINEERING BAY</button><button id="saveBtn">SAVE</button></nav>
+<section class="quest panel"><b>BOUNTY CONTRACT</b><span id="questText">Defeat 5 machines</span><div class="bar"><i id="questbar" class="xp"></i></div><small id="questCount">0 / 5</small></section>
+<div class="bottom"><div class="stick" id="stick"><div id="knob" class="knob"></div></div><div class="combat"><button id="pulse" class="skill">PULSE<small>AREA</small></button><button id="laser" class="skill">LASER<small>BEAM</small></button><button id="shield" class="skill">SHIELD<small>GUARD</small></button><button id="dash" class="skill">DASH</button><button id="jump" class="skill">JUMP</button><button id="hit" class="attack">ATTACK</button></div></div>
+<button id="portalBtn" class="portal">PORTAL</button><div class="hint">WASD / joystick · drag to rotate · defeat Warden to unlock next world</div><div id="toast" class="toast"></div>
+<div id="modal" class="modal"><div class="card"><button id="close" class="close">✕</button><h2 id="modalTitle">ENGINEERING BAY</h2><p id="modalText">Upgrade your mech.</p><div id="shopItems"></div></div></div>
+</div><script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script><script src="assets/js/game.js" defer></script><script src="assets/js/pwa.js" defer></script><script type="module" src="assets/js/expansion/modules/boot.js"></script></body></html>
