@@ -132,7 +132,7 @@ const gate=environment.userData.portal,gd=player.position.distanceTo(gate.positi
 for(let i=effects.length-1;i>=0;i--){effects[i].life-=dt;if(effects[i].life<=0){scene.remove(effects[i].model);effects.splice(i,1)}}
 const target=player.position.clone(),offset=new THREE.Vector3(0,19,25);camera.position.lerp(target.clone().add(offset),.075);camera.lookAt(target.x,.7,target.z);
 if(gateSpin()){}renderer.render(scene,camera)}
-function gateSpin(){const g=environment.userData.portal;if(g)g.rotation.y=Math.sin(elapsed*.7)*.04;return true}
+function gateSpin(){const g=environment.userData.portal;if(g)g.rotation.y=Math.sin(elapsed*.7)*.04;const core=environment.userData.hubCore;if(core){core.rotation.y=elapsed*.55;core.rotation.x=Math.sin(elapsed*.7)*.18}return true}
 updateHud();$('loading').classList.add('hidden');camera.position.set(0,13,15);camera.lookAt(0,0,0);loop();
 window.__robotGameReady=true;
 addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,1.35))});
